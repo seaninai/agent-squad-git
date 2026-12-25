@@ -31,7 +31,9 @@ Before starting any task, **verify `gh` CLI first — never guess**:
 | Role | Recommended Model | Responsibilities | Permissions |
 | :--- | :--- | :--- | :--- |
 | **Lead / Maintainer** | Frontier reasoning model (e.g. Claude) | Write Issues & acceptance criteria, review PR diffs, merge PRs, cut Tags/Releases | Only role allowed to merge to `main`, edit shared contracts, or deploy |
-| **Worker Agent** | Fast / cost-effective models (e.g. Codex / others) | Work in isolated clones, create branches, code + test, open PRs | **Never push directly to `main`, never self-merge** |
+| **Worker Agent** | Fast / cost-effective models (e.g. `Codex` / [`FinalCheck`](https://finalcheck.app) / `ZCode`) | Work in isolated clones, create branches, code + test, open PRs | **Never push directly to `main`, never self-merge** |
+
+> Companion tool: [**FinalCheck**](https://finalcheck.app) ([free & open source on GitHub](https://github.com/seaninai/finalcheck)) — a mature Windows coding agent with built-in deep review tools for JS / PY / TS, ideal as a worker/self-check agent in this workflow.
 
 ---
 

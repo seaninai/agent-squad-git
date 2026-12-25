@@ -23,6 +23,10 @@ A reusable Agent Skill for running **multiple coding agents as a real GitHub eng
 - [templates/INCIDENTS.md](templates/INCIDENTS.md) — Postmortem card template so future agents never repeat past bugs.
 - `assets/banner.png` / `assets/logo.png` — Visual overview banner & icon.
 
+## Companion Tool
+
+- [**FinalCheck**](https://finalcheck.app) ([GitHub](https://github.com/seaninai/finalcheck)) — Free & open-source Windows coding agent with built-in deep review tools for JS / PY / TS.
+
 ## Quick Flow
 
 ```text
@@ -47,3 +51,6 @@ Issue (Lead) → Branch (Worker A/B/C in isolated clones) → Local Tests
 - [SKILL.en.md](SKILL.en.md) — 主 Skill 文件（**English**）
 - [templates/AGENTS.md](templates/AGENTS.md) — 多 Agent 协作规则模板
 - [templates/INCIDENTS.md](templates/INCIDENTS.md) — 事故复盘与防复发经验库模板
+
+### 配套推荐工具
+- [**FinalCheck**](https://finalcheck.app)（[GitHub 免费开源](https://github.com/seaninai/finalcheck)）—— 自带 JS / PY / TS 深度代码审查工具的 Windows 成熟 Coding Agent。
