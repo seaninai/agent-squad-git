@@ -5,6 +5,8 @@ description: Multi-agent collaborative development workflow on GitHub using a si
 
 # agent-squad-git — 单账号多 Agent GitHub 协作流水线
 
+> 语言：**中文版** | [English (SKILL.en.md)](SKILL.en.md)
+
 让多个 Coding Agent（如 Claude Code、Codex、Antigravity、Cursor 等）像正规软件团队一样协同开发同一个 GitHub 仓库：
 **降错误率 · 省高价模型额度 · 换任何新 Agent 零失忆接班。**
 
